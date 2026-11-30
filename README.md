@@ -2,41 +2,76 @@
 # 🥗 FreshTrack
 ### AI-Powered Food Inventory and Waste Reduction System
 
-FreshTrack is an AI-powered food inventory management application designed to help users track food items, monitor expiry dates, reduce food waste, and make better food consumption decisions.
+<p align="center">
+  An intelligent food inventory management application designed to reduce food waste through expiry tracking, smart recommendations, and machine learning.
+</p>
 
-## ✨ Features
+<p align="center">
+  🚀 <a href="https://freshtrack-ttlgvgsp2vefc8wjbbsjeh.streamlit.app/">Live Demo</a> |
+  💻 <a href="https://github.com/Dharshini-1804/FreshTrack">GitHub Repository</a>
+</p>
+
+---
+
+## 📌 About the Project
+
+FreshTrack is an AI-powered food inventory management system that helps users manage food items, monitor expiry dates, identify items that need immediate attention, and make better consumption decisions.
+
+The application combines inventory management, automated expiry alerts, and machine learning-based food waste risk estimation in one platform.
+
+## ✨ Key Features
 
 - **Food Inventory Management:** Add, view, and delete food items.
-- **Expiry Tracking:** Automatically calculate remaining shelf life.
-- **Expiry Notifications:** Display alerts for expired and soon-to-expire food.
-- **Notification History:** Store previous expiry alerts.
-- **AI Food Waste Prediction:** Estimate food-waste risk using a machine learning model.
-- **Smart Consumption Recommendations:** Suggest which food items should be used first.
-- **Colorful Dashboard:** Display inventory summaries and expiry status.
+- **Expiry Date Tracking:** Automatically calculate the remaining days before expiry.
+- **Expiry Notifications:** Display alerts for expired and soon-to-expire food items.
+- **Notification History:** Maintain a record of previous expiry alerts.
+- **AI Food Waste Prediction:** Estimate food waste risk using a trained machine learning model.
+- **Smart Consumption Recommendations:** Identify food items that should be consumed first.
+- **Interactive Dashboard:** Display inventory summaries and food expiry status.
+
+## 🖥️ Application Preview
+
+Visit the live application:
+
+https://freshtrack-ttlgvgsp2vefc8wjbbsjeh.streamlit.app/
 
 ## 🛠️ Technologies Used
 
-- Python
-- Streamlit
-- Pandas
-- Scikit-learn
-- SQLite
-- Plotly
-- Joblib
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Web application development |
+| Pandas | Data processing |
+| NumPy | Numerical operations |
+| Scikit-learn | Machine learning |
+| SQLite | Inventory and notification storage |
+| Matplotlib | Data visualization |
+| Plotly | Interactive visualization |
+| Joblib | Model serialization |
 
 ## 🤖 Machine Learning
 
-FreshTrack uses a Random Forest Classifier trained on a food-related dataset.
+FreshTrack uses a **Random Forest Classifier** to estimate food waste risk.
 
-The model predicts three dataset-defined risk categories:
+### Risk Categories
 
-- Low Risk
-- Medium Risk
-- High Risk
+- 🟢 Low Risk
+- 🟡 Medium Risk
+- 🔴 High Risk
 
-**Note:** Predictions are experimental estimates based on the training dataset. They are not guarantees of actual household food waste.
+### Model Development
 
-## 📁 Project Structure
+1. Dataset collection
+2. Data cleaning and preprocessing
+3. Feature selection
+4. Model training
+5. Model evaluation
+6. Model serialization using Joblib
+7. Integration with the Streamlit application
+
+**Note:** The model estimates dataset-defined risk categories. These predictions are experimental and should not be interpreted as verified predictions of actual household food waste.
+
+## 📂 Project Structure
 
 ```text
 FreshTrack/
@@ -50,7 +85,7 @@ FreshTrack/
 │   └── .gitkeep
 │
 ├── models/
-│   └── freshtrack_model.pkl
+│   └── freshtrack_model.joblib
 │
 └── src/
     ├── database.py
@@ -68,7 +103,7 @@ FreshTrack/
 git clone https://github.com/Dharshini-1804/FreshTrack.git
 ```
 
-### 2. Open the project folder
+### 2. Navigate to the project folder
 
 ```bash
 cd FreshTrack
@@ -80,9 +115,9 @@ cd FreshTrack
 python -m venv .venv
 ```
 
-### 4. Activate the environment
+### 4. Activate the virtual environment
 
-Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
@@ -100,17 +135,23 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 🎯 Project Objective
+The application will open in your browser.
 
-The main objective of FreshTrack is to help users manage food inventory efficiently, identify items approaching expiry, and reduce avoidable food waste through data-driven recommendations.
+## 🎯 Project Objectives
+
+- Improve food inventory management.
+- Reduce avoidable food waste.
+- Help users identify food items approaching expiry.
+- Provide data-driven food waste risk estimates.
+- Encourage better food consumption decisions.
 
 ## 🔮 Future Improvements
 
-- Mobile application support
-- Background push notifications
-- Barcode-based food entry
-- Personalized consumption recommendations
-- Improved real-world food waste prediction
+- Mobile application support.
+- Background push notifications.
+- Barcode-based food entry.
+- Personalized consumption recommendations.
+- Improved real-world food waste prediction.
 
 ## 👩‍💻 Developer
 
@@ -122,4 +163,5 @@ GitHub: https://github.com/Dharshini-1804
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
+⭐ If you find this project interesting, consider giving the repository a star!
+
