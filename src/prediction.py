@@ -2,7 +2,7 @@
 import joblib
 import pandas as pd
 
-MODEL_PATH = "models/freshtrack_model.pkl"
+MODEL_PATH = "models/freshtrack_model.joblib"
 
 model = joblib.load(MODEL_PATH)
 
